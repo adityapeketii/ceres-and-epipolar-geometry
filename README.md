@@ -1,0 +1,1 @@
+The Code for **TASK1** Part1 and Part2 [Ceres Solver] is inside SRC Folder and CMakeLists.txt is provided and The code for **Task 2** is in Q2.ipynb.

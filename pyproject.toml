@@ -1,0 +1,12 @@
+[project]
+name = "assignment-3-epipolar-geometry-and-ceres-optimusprimed"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "open3d>=0.19.0",
+    "opencv-python>=4.11.0.86",
+]
